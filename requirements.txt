@@ -1,0 +1,7 @@
+pandas
+numpy
+sentence-transformers
+requests
+scikit-learn
+
+
